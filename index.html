@@ -1,90 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>BIT Study Dashboard</title>
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>BIT Study Dashboard - Home</title>
+<link rel="stylesheet" href="style.css" />
+<script defer src="script.js"></script>
 </head>
 <body>
-  <header>
-    <div class="container">
-      <h1>BIT Study Dashboard</h1>
-      <button id="toggleTheme">Toggle Theme</button>
-    </div>
-  </header>
+<nav>
+  <div class="logo">BIT Study Dashboard</div>
+  <ul>
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="subjects.html">Subjects</a></li>
+    <li><a href="exam.html">Exam Countdown</a></li>
+    <li><a href="tools.html">Tools</a></li>
+    <li><button id="theme-toggle">Toggle Theme</button></li>
+    <li><a href="login.html">Logout</a></li>
+  </ul>
+</nav>
 
-  <main class="container">
-    <section id="countdown" class="card">
-      <h2>📅 Pre-Board Countdown</h2>
-      <p id="examTimer">Loading...</p>
-    </section>
-
-    <section id="subjects" class="card">
-      <h2>📚 Subjects</h2>
-      <div id="subjectContainer">
-
-        <div class="subject-card" data-subject="Java">
-          <h3>Java</h3>
-          <ul>
-            <li><input type="checkbox" data-id="java-1" /> OOP</li>
-            <li><input type="checkbox" data-id="java-2" /> Inheritance</li>
-            <li><input type="checkbox" data-id="java-3" /> Exception Handling</li>
-          </ul>
-          <div class="progress-bar"><div class="bar"></div></div>
-        </div>
-
-        <div class="subject-card" data-subject="Operating System">
-          <h3>Operating System</h3>
-          <ul>
-            <li><input type="checkbox" data-id="os-1" /> Process Management</li>
-            <li><input type="checkbox" data-id="os-2" /> Memory Management</li>
-            <li><input type="checkbox" data-id="os-3" /> Scheduling</li>
-          </ul>
-          <div class="progress-bar"><div class="bar"></div></div>
-        </div>
-
-        <div class="subject-card" data-subject="Networking">
-          <h3>Networking</h3>
-          <ul>
-            <li><input type="checkbox" data-id="net-1" /> OSI Model</li>
-            <li><input type="checkbox" data-id="net-2" /> TCP/IP</li>
-            <li><input type="checkbox" data-id="net-3" /> Routing Protocols</li>
-          </ul>
-          <div class="progress-bar"><div class="bar"></div></div>
-        </div>
-
-        <div class="subject-card" data-subject="Math II">
-          <h3>Math II</h3>
-          <ul>
-            <li><input type="checkbox" data-id="math-1" /> Laplace Transform</li>
-            <li><input type="checkbox" data-id="math-2" /> Fourier Series</li>
-            <li><input type="checkbox" data-id="math-3" /> Complex Numbers</li>
-          </ul>
-          <div class="progress-bar"><div class="bar"></div></div>
-        </div>
-
-        <div class="subject-card" data-subject="Internet Fundamentals">
-          <h3>Internet Fundamental & Application</h3>
-          <ul>
-            <li><input type="checkbox" data-id="netapp-1" /> HTML/CSS</li>
-            <li><input type="checkbox" data-id="netapp-2" /> Web Hosting</li>
-            <li><input type="checkbox" data-id="netapp-3" /> Web Protocols</li>
-          </ul>
-          <div class="progress-bar"><div class="bar"></div></div>
-        </div>
-
-      </div>
-    </section>
-
-    <section id="todo" class="card">
-      <h2>✅ To-Do List</h2>
-      <input type="text" id="taskInput" placeholder="Enter a task" />
-      <button onclick="addTask()">Add</button>
-      <ul id="taskList"></ul>
-    </section>
-  </main>
-
-  <script src="script.js"></script>
+<main class="home-main">
+  <h1>Welcome to BIT Study Dashboard</h1>
+  <p>Your personal study companion to keep you organized and motivated.</p>
+  <p>Use the navigation bar to explore your subjects, exam countdown, and study tools.</p>
+</main>
 </body>
 </html>

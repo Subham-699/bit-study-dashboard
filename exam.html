@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>BIT Study Dashboard - Exam Countdown</title>
+<link rel="stylesheet" href="style.css" />
+<script defer src="script.js"></script>
+</head>
+<body>
+<nav>
+  <div class="logo">BIT Study Dashboard</div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="subjects.html">Subjects</a></li>
+    <li><a href="exam.html" class="active">Exam Countdown</a></li>
+    <li><a href="tools.html">Tools</a></li>
+    <li><button id="theme-toggle">Toggle Theme</button></li>
+    <li><a href="login.html">Logout</a></li>
+  </ul>
+</nav>
+
+<main class="exam-main">
+  <h1>Pre-Board Exam Countdown</h1>
+  <div id="countdown">
+    <div class="time-box">
+      <span id="days" class="time-number">00</span>
+      <span class="time-label">Days</span>
+    </div>
+    <div class="time-box">
+      <span id="hours" class="time-number">00</span>
+      <span class="time-label">Hours</span>
+    </div>
+    <div class="time-box">
+      <span id="minutes" class="time-number">00</span>
+      <span class="time-label">Minutes</span>
+    </div>
+    <div class="time-box">
+      <span id="seconds" class="time-number">00</span>
+      <span class="time-label">Seconds</span>
+    </div>
+  </div>
+  <p class="exam-message" id="exam-message"></p>
+</main>
+</body>
+</html>
